@@ -1,0 +1,2 @@
+</ "The severest economy must be observed in all public expenditures, and extravagance stopped wherever it is found, and prevented wherever in the future it may be developed."
+— William McKinley, 25th President of the United States />
