@@ -1,0 +1,2 @@
+</ "Every power which it has granted is to be exercised for the public good; but no pretense of utility, no honest conviction, even, of what might be expedient, can justify the assumption of any power not granted."
+— Millard Fillmore, 13th President of the United States />
