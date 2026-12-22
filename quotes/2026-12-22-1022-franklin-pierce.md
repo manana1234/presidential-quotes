@@ -1,0 +1,2 @@
+</ "It must be felt that there is no national security but in the nation's humble, acknowledged dependence upon God and His overruling providence."
+— Franklin Pierce, 14th President of the United States />
