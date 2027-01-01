@@ -1,0 +1,2 @@
+</ "But the bulwark of our defense is the national militia, which in the present state of our intelligence and population must render us invincible."
+— Andrew Jackson, 7th President of the United States />
